@@ -1,10 +1,10 @@
 {
   "name": "orion-tutorial-engine",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "private": true,
   "scripts": {
     "start": "remotion studio src/index.ts",
-    "render": "remotion render src/index.ts ORIONTutorialDemo out/orion-tutorial-demo.mp4",
+    "render": "remotion render src/index.ts ORIONTutorialV2 out/orion-tutorial-v2.mp4",
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
