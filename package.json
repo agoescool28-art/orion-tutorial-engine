@@ -1,11 +1,15 @@
 {
   "name": "orion-tutorial-engine",
-  "version": "2.0.0",
+  "version": "3.0.0",
   "private": true,
   "scripts": {
     "start": "remotion studio src/index.ts",
     "render": "remotion render src/index.ts ORIONTutorialV2 out/orion-tutorial-v2.mp4",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "hf:doctor": "hyperframes doctor",
+    "hf:init": "hyperframes init orion-hyperframes --example kinetic-type --non-interactive",
+    "hf:lint": "hyperframes lint ./orion-hyperframes",
+    "hf:inspect": "hyperframes inspect ./orion-hyperframes"
   },
   "dependencies": {
     "@remotion/cli": "^4.0.0",
