@@ -7,7 +7,7 @@ export const ExcelWorkspace: React.FC = () => {
  const scale=spring({frame:f,fps,config:{damping:18,stiffness:80}});
  const selected=Math.min(3,Math.max(0,Math.floor(Math.max(0,f-110)/95)));
  const showFormula=f>360;
- return <div style={{width:'100%',height:'100%',background:'#f4f7f5',borderRadius:30,overflow:'hidden',fontFamily:'Arial',color:'#1a2821',boxShadow:'0 35px 100px #0006',transform:`scale(${.96+scale*.04})'}}>
+ return <div style={{width:'100%',height:'100%',background:'#f4f7f5',borderRadius:30,overflow:'hidden',fontFamily:'Arial',color:'#1a2821',boxShadow:'0 35px 100px #0006',transform:`scale(${.96+scale*.04})`}}>
   <div style={{height:78,background:'#176b45',color:'#fff',display:'flex',alignItems:'center',padding:'0 30px',fontSize:26,fontWeight:800}}>EXCEL <span style={{opacity:.7,fontWeight:400,marginLeft:14}}>· DATABASE PESERTA</span></div>
   <div style={{padding:26}}>
    <div style={{display:'grid',gridTemplateColumns:'90px 1fr 180px 170px',background:'#dcebe2',fontWeight:800,fontSize:20}}>{['ID','Nama','Kategori','Foto'].map(x=><div key={x} style={{padding:16}}>{x}</div>)}</div>
