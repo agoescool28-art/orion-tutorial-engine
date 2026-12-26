@@ -12,7 +12,7 @@ const steps=[
 ];
 export const ORIONTutorialV2:React.FC=()=>{
  const f=useCurrentFrame();
- const progress=interpolate(f,[0,1080],[0,100],{extrapolateLeft:'clamp',extrapolateRight:'clamp'});
+ const progress=interpolate(f,[0,840],[0,100],{extrapolateLeft:'clamp',extrapolateRight:'clamp'});
  const pulse=interpolate(f%60,[0,30,60],[.96,1,.96]);
  return <AbsoluteFill style={{background:'#0d1713',fontFamily:'Arial',overflow:'hidden'}}>
   <AbsoluteFill style={{background:'radial-gradient(ellipse at 50% 12%,#285541 0%,#0d1713 66%)'}}/>
